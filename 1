@@ -1,0 +1,33 @@
+import React from "react";
+import './App.css';
+import Dog from './Dog'
+
+function App(){
+ const [클릭, set클릭함수] = useState([1, 2, 3]);
+
+ function 값변경(){
+  const 배열변경 [클릭]
+  배열변경[1] =4;
+  set클릭함수(배열변경)
+}
+
+ function 값변경(){
+  const 배열변경 [클릭]
+  배열변경[1] =2;
+  set클릭함수(배열변경)
+}
+
+return(
+  <>
+  <p>{클릭}</p>
+  <button
+  onClick={값변경}
+  >클릭변경</button>
+  <button
+  onClick={값변경}
+  >기존</button>
+
+</>
+)
+}
+export default App;
