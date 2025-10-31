@@ -1,0 +1,42 @@
+import React, { useState } from "react";
+import './App.css';
+
+function App(){
+  const [input, setinput] = useState({
+    name : "",
+    email: "",
+    tel: "",
+  })
+  const {name, email, tel} = input;
+ //fn
+  const onChangeFn = (e)=>{
+      const value = e.target.value;
+      const id = e.target.id;
+
+      setinput({...input,[id]: value,});
+  }
+  
+  return(
+    <>
+    <div>
+       <p>이름</p>
+       <input type="text"id="name" value={name} onChange={onChangeFn} />
+    </div>
+    <div>
+       <p>email</p>
+       <input type="text"id="email" value={email} onChange={onChangeFn} />
+    </div>
+    <div>
+       <p>전화번호</p>
+       <input type="text"id="tel" value={tel} onChange={onChangeFn} />
+    </div>
+
+    <p>이름 : {name}</p>
+    <p>메일 : {email}</p>
+    <p>전화번호 : {tel}</p>
+   
+    </>
+  )
+}
+export default App;
+ 
